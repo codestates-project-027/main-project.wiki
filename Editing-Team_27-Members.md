@@ -5,3 +5,8 @@
 |최동현(BE)|백엔드 땔감|https://github.com/5witchkr|https://5witch.tistory.com/|
 |양해정(FE)|a.k.a haejeong|https://github.com/Haejeongy||
 |안서원(FE)|FE 코린이|https://github.com/random-olive||    
+    
+ 
+## 기술 스택🛠
+* FE  
+* BE
