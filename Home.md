@@ -1,4 +1,4 @@
-# :sparkles: Welcome to the 팀이름(미정) wiki! :sparkles:
+# :sparkles: Welcome to the team027 wiki! :sparkles:
 
 코드스테이츠 Software bootcamp를 함께 하고 있는 동료들이 모였습니다:innocent:
 
