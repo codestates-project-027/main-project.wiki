@@ -17,9 +17,9 @@
 3. Styled component
 
 * BE
-1. Java 
-2. Spring Boot 
-3. H2 Database
+1. Spring Boot
+2. Spring Data JPA
+3. -
 
 * 배포 : AWS
 
