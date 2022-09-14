@@ -21,5 +21,8 @@
 2. Spring Boot 
 3. H2 Database
 
-* 배포
-AWS
+* 배포 : AWS
+
+* 테스팅 Tool : Junit
+
+* 협업 Tool : 디스코드, 카카오톡, 노션, Git hub
